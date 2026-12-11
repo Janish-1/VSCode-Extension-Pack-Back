@@ -1,9 +1,9 @@
 {
   "name": "backendpack",
   "displayName": "BackendPack",
-  "description": "AI-free backend development kit: Python, Java, PHP/Laravel, .NET, Go, Rust, Ruby, Kotlin, databases, containers and DevOps.",
+  "description": "AI-free backend development kit: Python, Java, PHP/Laravel, .NET, Go, Rust, Ruby, Kotlin and database tooling.",
   "publisher": "JanishPancholi",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "MIT",
   "engines": {
     "vscode": "^1.100.0"
@@ -20,71 +20,35 @@
     "go",
     "rust",
     "database",
-    "docker"
+    "kotlin"
   ],
   "extensionPack": [
     "eamodio.gitlens",
-    "mhutchie.git-graph",
-    "codezombiech.gitignore",
-
     "editorconfig.editorconfig",
     "usernamehw.errorlens",
-    "gruntfuggly.todo-tree",
     "humao.rest-client",
     "42Crunch.vscode-openapi",
     "redhat.vscode-yaml",
     "tamasfe.even-better-toml",
-    "yzhang.markdown-all-in-one",
-
-    "dbaeumer.vscode-eslint",
-    "esbenp.prettier-vscode",
-
     "ms-python.python",
     "charliermarsh.ruff",
     "batisteo.vscode-django",
-    "KevinRose.vsc-python-indent",
-    "njpwerner.autodocstring",
-
     "vscjava.vscode-java-pack",
-    "vmware.vscode-boot-dev-pack",
     "fwcd.kotlin",
-
     "bmewburn.vscode-intelephense-client",
     "xdebug.php-debug",
     "junstyle.php-cs-fixer",
-    "neilbrayfield.php-docblocker",
-    "mehedidracula.php-namespace-resolver",
     "laravel.vscode-laravel",
-    "ryannaddy.laravel-artisan",
     "shufo.vscode-blade-formatter",
-
     "ms-dotnettools.csdevkit",
-
     "golang.go",
-
     "rust-lang.rust-analyzer",
-
     "shopify.ruby-lsp",
-    "KoichiSasada.vscode-rdbg",
-
-    "sswg.swift-lang",
-
     "ms-mssql.mssql",
     "ms-ossdata.vscode-pgsql",
     "mongodb.mongodb-vscode",
     "ms-azuretools.vscode-cosmosdb",
     "prisma.prisma",
-    "mtxr.sqltools",
-    "cweijan.vscode-database-client2",
-
-    "ms-azuretools.vscode-containers",
-    "ms-kubernetes-tools.vscode-kubernetes-tools",
-    "hashicorp.terraform",
-    "redhat.ansible",
-    "timonwong.shellcheck",
-
-    "ms-vscode-remote.remote-ssh",
-    "ms-vscode-remote.remote-wsl",
-    "ms-vscode-remote.remote-containers"
+    "cweijan.vscode-database-client2"
   ]
 }

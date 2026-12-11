@@ -4,6 +4,6 @@ All notable changes to the "backendpack" extension pack will be documented in th
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
-## [Unreleased]
+## [0.2.0] - 2026-12-11
 
-- Initial release
+- Removed optional and overlapping extensions from the pack.
